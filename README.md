@@ -32,6 +32,6 @@ One Pro license unlocks both the extension and the optional QuitP Desktop Applic
 - **Individuals Quitting Porn:** Overcome urges with enforced cooldown locks, uninstall protection, and motivation redirects.
 - **NoFap & Self-Improvement Community:** Maintain clean browsing habits, eliminate workarounds, and track your progress.
 - **Parents & Families:** Automatically enforce SafeSearch across search engines and disable Incognito mode. blocker &amp; adult-content filter Chrome extension. Enforce Safe Search and Block Sites with QuitP
-<img width="1808" height="1248" alt="quitp-popup-clean" src="https://github.com/user-attachments/assets/512fdc14-e51a-4c51-af86-40c077d52a96" />
-<img width="2560" height="1600" alt="quitp-desktop-app" src="https://github.com/user-attachments/assets/6fa94e31-92e8-482e-a689-c9b7d74127a8" />
+![QuitP Chrome Extension Popup](https://github.com/user-attachments/assets/512fdc14-e51a-4c51-af86-40c077d52a96)
+![QuitP Windows Desktop Companion App](https://github.com/user-attachments/assets/6fa94e31-92e8-482e-a689-c9b7d74127a8)
 
